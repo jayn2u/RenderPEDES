@@ -1,0 +1,43 @@
+[project]
+name = "renderpedes"
+version = "0.1.0"
+description = "Synthetic training data for text-based person search"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=11",
+]
+
+[project.optional-dependencies]
+train = [
+    "scikit-learn>=1.7",
+    "open-clip-torch>=2.32",
+    "python-dotenv>=1.2.4",
+    "torch>=2.9",
+    "torchvision>=0.24",
+    "wandb>=0.30.0",
+]
+rasa = ["ruamel.yaml>=0.18", "timm", "einops", "numpy", "transformers==4.57.6", "torch>=2.9", "torchvision>=0.24"]
+gen = [
+    "accelerate>=1.10",
+    "huggingface-hub>=0.34",
+    "torch>=2.9",
+    "torchvision>=0.24",
+    "diffusers>=0.36",
+    "transformers>=4.57",
+]
+
+[project.scripts]
+renderpedes = "renderpedes.cli:main"
+
+[tool.uv.build-backend]
+module-name = "renderpedes"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

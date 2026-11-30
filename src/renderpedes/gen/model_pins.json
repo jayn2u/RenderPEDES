@@ -1,0 +1,585 @@
+{
+ "PekingU/rtdetr_r50vd_coco_o365": {
+  "files": [
+   {
+    "blob": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "lfs": false,
+    "path": ".gitattributes",
+    "size": 1519
+   },
+   {
+    "blob": "d009d01cc33f9e246cb398c0a7ceeddf5f7ef4cf",
+    "lfs": false,
+    "path": "README.md",
+    "size": 9122
+   },
+   {
+    "blob": "9b36a8585ec3dd2dc6483a7ed5b855f732abc287",
+    "lfs": false,
+    "path": "config.json",
+    "size": 5113
+   },
+   {
+    "blob": "59abc0b00bea0cc8f7e9ce053c29189a348605bb337123609a7fe02e4ea830a0",
+    "lfs": true,
+    "path": "model.safetensors",
+    "size": 172175856
+   },
+   {
+    "blob": "0eaa5c051317a3725f47218ae30b6e654f0ece36",
+    "lfs": false,
+    "path": "preprocessor_config.json",
+    "size": 841
+   }
+  ],
+  "patterns": null,
+  "revision": "457857cec8ac28ddede40ecee9eed2beca321af8"
+ },
+ "Qwen/Qwen2.5-VL-7B-Instruct": {
+  "files": [
+   {
+    "blob": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "lfs": false,
+    "path": ".gitattributes",
+    "size": 1519
+   },
+   {
+    "blob": "5f169031e3f61faa8262272000c36d54bdc9b926",
+    "lfs": false,
+    "path": "README.md",
+    "size": 18574
+   },
+   {
+    "blob": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+    "lfs": false,
+    "path": "chat_template.json",
+    "size": 1050
+   },
+   {
+    "blob": "58ee12a9fb3d8708a1e41e49cb9aa5ac5017b6a6",
+    "lfs": false,
+    "path": "config.json",
+    "size": 1374
+   },
+   {
+    "blob": "1088c9865dbf2e8152485664bb07495e89a14efb",
+    "lfs": false,
+    "path": "generation_config.json",
+    "size": 216
+   },
+   {
+    "blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "lfs": false,
+    "path": "merges.txt",
+    "size": 1671839
+   },
+   {
+    "blob": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+    "lfs": true,
+    "path": "model-00001-of-00005.safetensors",
+    "size": 3900233256
+   },
+   {
+    "blob": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+    "lfs": true,
+    "path": "model-00002-of-00005.safetensors",
+    "size": 3864726320
+   },
+   {
+    "blob": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+    "lfs": true,
+    "path": "model-00003-of-00005.safetensors",
+    "size": 3864726424
+   },
+   {
+    "blob": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+    "lfs": true,
+    "path": "model-00004-of-00005.safetensors",
+    "size": 3864733680
+   },
+   {
+    "blob": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+    "lfs": true,
+    "path": "model-00005-of-00005.safetensors",
+    "size": 1089994880
+   },
+   {
+    "blob": "f0c9e9b8e043f5de0ac99fd8b2ea75515d811e7b",
+    "lfs": false,
+    "path": "model.safetensors.index.json",
+    "size": 57619
+   },
+   {
+    "blob": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+    "lfs": false,
+    "path": "preprocessor_config.json",
+    "size": 350
+   },
+   {
+    "blob": "443909a61d429dff23010e5bddd28ff530edda00",
+    "lfs": false,
+    "path": "tokenizer.json",
+    "size": 7031645
+   },
+   {
+    "blob": "91684ea3dc135a7d815e2c932054ce88c1aab41f",
+    "lfs": false,
+    "path": "tokenizer_config.json",
+    "size": 5702
+   },
+   {
+    "blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false,
+    "path": "vocab.json",
+    "size": 2776833
+   }
+  ],
+  "patterns": null,
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+ },
+ "Tongyi-MAI/Z-Image-Turbo": {
+  "files": [
+   {
+    "blob": "c88e3c116b124ca91c94af1ac21d6d0db7deaa58",
+    "lfs": false,
+    "path": ".gitattributes",
+    "size": 2187
+   },
+   {
+    "blob": "352aecd07acc46ad96d42ae6a7ef62f8f17172d5",
+    "lfs": false,
+    "path": "README.md",
+    "size": 13684
+   },
+   {
+    "blob": "2e6f3053b98d097f2aa11d3892bd9307326db41b65336bea54dc5825a0e03077",
+    "lfs": true,
+    "path": "assets/DMDR.webp",
+    "size": 172966
+   },
+   {
+    "blob": "6f9895b3246d2547bac74bbe0be975da500eaae93f2cad4248ad3281786b1ac6",
+    "lfs": true,
+    "path": "assets/Z-Image-Gallery.pdf",
+    "size": 15767436
+   },
+   {
+    "blob": "261af62ecc7e9749ae28e1d3a84e2f70a6c192d2017b7d8f020c7bff982ef59c",
+    "lfs": true,
+    "path": "assets/architecture.webp",
+    "size": 422392
+   },
+   {
+    "blob": "4568ca559b997fc38f57dc1c3f5b1da3a3c144ae12419caa855ced972bf8c7aa",
+    "lfs": true,
+    "path": "assets/decoupled-dmd.webp",
+    "size": 152062
+   },
+   {
+    "blob": "e9fd4aa185bb7bff2b5515f2001b4d80df330595e78d6a098142e5a232bb4e4e",
+    "lfs": true,
+    "path": "assets/leaderboard.png",
+    "size": 2034429
+   },
+   {
+    "blob": "67cbfa6780584dce044144fb86afe495e3147abd",
+    "lfs": false,
+    "path": "assets/leaderboard.webp",
+    "size": 63754
+   },
+   {
+    "blob": "96c16b2c8d8dc67bb92ecc22d54b9955ab55136977f515bb76f4b2eb42eb3cdb",
+    "lfs": true,
+    "path": "assets/reasoning.png",
+    "size": 7696993
+   },
+   {
+    "blob": "f6ee74e066e00596e429f5a08140aebae1678e5935ce1e11ca6c1c6cd72432ee",
+    "lfs": true,
+    "path": "assets/showcase.jpg",
+    "size": 6433750
+   },
+   {
+    "blob": "7d720c3157fd0b0c1f07ac826c6d380b4bcb1b6933c64eb11bfe804ccf7c26f4",
+    "lfs": true,
+    "path": "assets/showcase_editing.png",
+    "size": 4746838
+   },
+   {
+    "blob": "697e6f6857f619314173508df72a14314cbb43e67475de7494123bb8b4f4eb2c",
+    "lfs": true,
+    "path": "assets/showcase_realistic.png",
+    "size": 6256136
+   },
+   {
+    "blob": "3556dd66be2200d53f957424e12ecf914ddf3eded151cde86c7353f8b231284f",
+    "lfs": true,
+    "path": "assets/showcase_rendering.png",
+    "size": 7599237
+   },
+   {
+    "blob": "570c63a7c5580f63d0a8ed622324f50015dcf914",
+    "lfs": false,
+    "path": "model_index.json",
+    "size": 467
+   },
+   {
+    "blob": "2349bc43351afa730341d07dd44fce4ace1c4257",
+    "lfs": false,
+    "path": "scheduler/scheduler_config.json",
+    "size": 173
+   },
+   {
+    "blob": "e49eccdc32f36da9c09cfa0e737084f9e0105e5e",
+    "lfs": false,
+    "path": "text_encoder/config.json",
+    "size": 726
+   },
+   {
+    "blob": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false,
+    "path": "text_encoder/generation_config.json",
+    "size": 239
+   },
+   {
+    "blob": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+    "lfs": true,
+    "path": "text_encoder/model-00001-of-00003.safetensors",
+    "size": 3957900840
+   },
+   {
+    "blob": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+    "lfs": true,
+    "path": "text_encoder/model-00002-of-00003.safetensors",
+    "size": 3987450520
+   },
+   {
+    "blob": "7ca841ee75b9c61267c0c6148fd8d096d3d21b6d3e161256a9b878154f91fc52",
+    "lfs": true,
+    "path": "text_encoder/model-00003-of-00003.safetensors",
+    "size": 99630640
+   },
+   {
+    "blob": "95c0a0059df040d75dc6c396b174382cf61d2f91",
+    "lfs": false,
+    "path": "text_encoder/model.safetensors.index.json",
+    "size": 32819
+   },
+   {
+    "blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false,
+    "path": "tokenizer/merges.txt",
+    "size": 1671853
+   },
+   {
+    "blob": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "lfs": true,
+    "path": "tokenizer/tokenizer.json",
+    "size": 11422654
+   },
+   {
+    "blob": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false,
+    "path": "tokenizer/tokenizer_config.json",
+    "size": 9732
+   },
+   {
+    "blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false,
+    "path": "tokenizer/vocab.json",
+    "size": 2776833
+   },
+   {
+    "blob": "c579190a5e03d602a2fd9647221c9d0d9441f150",
+    "lfs": false,
+    "path": "transformer/config.json",
+    "size": 473
+   },
+   {
+    "blob": "95facd593e2549e8252acb571c653d57f7ddb7f1060d4e81712f152555a88804",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+    "size": 9973693184
+   },
+   {
+    "blob": "a4bbe43ee184a1fb5af4b412d27555f532893bdc3165b1149e304ed82b5d7015",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+    "size": 9973714824
+   },
+   {
+    "blob": "aba4e37a590e63210878160a718d916d80398f4e1f78ab6c9b2b2a00d92769fa",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+    "size": 4672282880
+   },
+   {
+    "blob": "a3cadc1ed28e334ef58d4e6bbda107e25168ef47",
+    "lfs": false,
+    "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+    "size": 48969
+   },
+   {
+    "blob": "894fa30ac1950cef422189d2d4cef11043c62875",
+    "lfs": false,
+    "path": "vae/config.json",
+    "size": 805
+   },
+   {
+    "blob": "f5b59a26851551b67ae1fe58d32e76486e1e812def4696a4bea97f16604d40a3",
+    "lfs": true,
+    "path": "vae/diffusion_pytorch_model.safetensors",
+    "size": 167666902
+   }
+  ],
+  "patterns": null,
+  "revision": "f332072aa78be7aecdf3ee76d5c247082da564a6"
+ },
+ "black-forest-labs/FLUX.1-schnell": {
+  "files": [
+   {
+    "blob": "d02a8ab09a5e82933d8d59e499169c8ae26f128e",
+    "lfs": false,
+    "path": "README.md",
+    "size": 3681
+   },
+   {
+    "blob": "f2dcd899e03be059304cc980a87bb9389008ba2f",
+    "lfs": false,
+    "path": "model_index.json",
+    "size": 536
+   },
+   {
+    "blob": "0bdb1b0ee10b0b31745d2654369613d432dc297a",
+    "lfs": false,
+    "path": "scheduler/scheduler_config.json",
+    "size": 274
+   },
+   {
+    "blob": "5ebd923ce51522c605f64ab3d26ea024672777b6",
+    "lfs": false,
+    "path": "text_encoder/config.json",
+    "size": 613
+   },
+   {
+    "blob": "893d67a23f4693ed42cdab4cbad7fe3e727cf59609c40da28a46b5470f9ed082",
+    "lfs": true,
+    "path": "text_encoder/model.safetensors",
+    "size": 246144352
+   },
+   {
+    "blob": "b00a8a6908682a2091f1194b81f220fd2b67c41c",
+    "lfs": false,
+    "path": "text_encoder_2/config.json",
+    "size": 782
+   },
+   {
+    "blob": "ec87bffd1923e8b2774a6d240c922a41f6143081d52cf83b8fe39e9d838c893e",
+    "lfs": true,
+    "path": "text_encoder_2/model-00001-of-00002.safetensors",
+    "size": 4994582224
+   },
+   {
+    "blob": "a5640855b301fcdbceddfa90ae8066cd9414aff020552a201a255ecf2059da00",
+    "lfs": true,
+    "path": "text_encoder_2/model-00002-of-00002.safetensors",
+    "size": 4530066360
+   },
+   {
+    "blob": "c8728bc3dca59d2616a2a594cbac3ddb9eb77d5b",
+    "lfs": false,
+    "path": "text_encoder_2/model.safetensors.index.json",
+    "size": 19885
+   },
+   {
+    "blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+    "lfs": false,
+    "path": "tokenizer/merges.txt",
+    "size": 524619
+   },
+   {
+    "blob": "cf0682d6de72c1547f41b4f6d7c59f62deffef94",
+    "lfs": false,
+    "path": "tokenizer/special_tokens_map.json",
+    "size": 588
+   },
+   {
+    "blob": "180a4e1be2a7d0b38a44108d6f24f585f35147b1",
+    "lfs": false,
+    "path": "tokenizer/tokenizer_config.json",
+    "size": 705
+   },
+   {
+    "blob": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+    "lfs": false,
+    "path": "tokenizer/vocab.json",
+    "size": 1059962
+   },
+   {
+    "blob": "17ade346a1042cbe0c1436f5bedcbd85c099d582",
+    "lfs": false,
+    "path": "tokenizer_2/special_tokens_map.json",
+    "size": 2543
+   },
+   {
+    "blob": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "lfs": true,
+    "path": "tokenizer_2/spiece.model",
+    "size": 791656
+   },
+   {
+    "blob": "21ed409afa3df5a822caa0fd5da30d13941f90b5",
+    "lfs": false,
+    "path": "tokenizer_2/tokenizer.json",
+    "size": 2424235
+   },
+   {
+    "blob": "b336fa236135e6c87e246485e4d69e415cc57da0",
+    "lfs": false,
+    "path": "tokenizer_2/tokenizer_config.json",
+    "size": 20817
+   },
+   {
+    "blob": "67e7b3526946734ed5f9014dc8fc2557714cce3e",
+    "lfs": false,
+    "path": "transformer/config.json",
+    "size": 321
+   },
+   {
+    "blob": "9b633dbe87316385c5b1c262bd4b5a01e3d955170661d63dcec8a01e89c0d820",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+    "size": 9962580296
+   },
+   {
+    "blob": "58b4434078f0c2567ddc54e3b5cbf39626ab55fbd9d5c22956e183668f535dec",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+    "size": 9949328904
+   },
+   {
+    "blob": "e2cbc25471ed5186e69a9b51098300cb2f612556453e38a372c851a220ed238d",
+    "lfs": true,
+    "path": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+    "size": 3870584832
+   },
+   {
+    "blob": "bf1b236a5e90a3e5ffc62c916914d3696ad276e7",
+    "lfs": false,
+    "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+    "size": 120822
+   },
+   {
+    "blob": "b43183d0f5f0274bccd8054cd0069fc1d5f64586",
+    "lfs": false,
+    "path": "vae/config.json",
+    "size": 774
+   },
+   {
+    "blob": "f5b59a26851551b67ae1fe58d32e76486e1e812def4696a4bea97f16604d40a3",
+    "lfs": true,
+    "path": "vae/diffusion_pytorch_model.safetensors",
+    "size": 167666902
+   }
+  ],
+  "patterns": [
+   "README.md",
+   "model_index.json",
+   "scheduler/*",
+   "text_encoder/*",
+   "text_encoder_2/*",
+   "tokenizer/*",
+   "tokenizer_2/*",
+   "transformer/*",
+   "vae/*"
+  ],
+  "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9"
+ },
+ "timm/vit_base_patch16_clip_224.openai": {
+  "files": [
+   {
+    "blob": "dc243a200b2985d64c7a477742769909b27a34e7",
+    "lfs": false,
+    "path": "config.json",
+    "size": 617
+   },
+   {
+    "blob": "29d111d85c126432f30ae4035cd04d044a524ada",
+    "lfs": false,
+    "path": "open_clip_config.json",
+    "size": 556
+   },
+   {
+    "blob": "4b8699299b1e8997753c64b052ba32031449d5d853f55a039148560ee02b820f",
+    "lfs": true,
+    "path": "open_clip_model.safetensors",
+    "size": 598516980
+   },
+   {
+    "blob": "cf0682d6de72c1547f41b4f6d7c59f62deffef94",
+    "lfs": false,
+    "path": "special_tokens_map.json",
+    "size": 588
+   },
+   {
+    "blob": "2678952b7d32756b6fb4a3012a8f62d66cdecdc1",
+    "lfs": false,
+    "path": "tokenizer.json",
+    "size": 3642035
+   },
+   {
+    "blob": "cc5adb8e243d228289e38199208539e2c440faab",
+    "lfs": false,
+    "path": "tokenizer_config.json",
+    "size": 706
+   },
+   {
+    "blob": "182766ce89b439768edadda342519f33802f5364",
+    "lfs": false,
+    "path": "vocab.json",
+    "size": 862328
+   }
+  ],
+  "patterns": [
+   "open_clip_model.safetensors",
+   "*.json"
+  ],
+  "revision": "977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d"
+ },
+ "usyd-community/vitpose-base-simple": {
+  "files": [
+   {
+    "blob": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "lfs": false,
+    "path": ".gitattributes",
+    "size": 1519
+   },
+   {
+    "blob": "574afe65d19196212dff322108331b8b70d1282f",
+    "lfs": false,
+    "path": "README.md",
+    "size": 11366
+   },
+   {
+    "blob": "1b67bee43739da1ddd4bd9eb4e0d3285d83a7583",
+    "lfs": false,
+    "path": "config.json",
+    "size": 1798
+   },
+   {
+    "blob": "85375373893ddd3641f3912821073e53f5435f9e966e1dca59d004454bfe4fdf",
+    "lfs": true,
+    "path": "model.safetensors",
+    "size": 343673076
+   },
+   {
+    "blob": "f32212e2068c2108e755fc3e2d65aeb8c2585bec",
+    "lfs": false,
+    "path": "preprocessor_config.json",
+    "size": 363
+   }
+  ],
+  "patterns": null,
+  "revision": "a93ac0c67e0b7e2c55287d21d4c460c8f3c54d45"
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "version": "p10a-cuhk-style-v1",
+ "seed": 20261106,
+ "written": "2026-11-06 KST, from scratch; no CUHK-PEDES, ICFG-PEDES or RSTPReid caption or image file was opened",
+ "public_statistics": {
+  "cuhk_pedes": {
+   "source": "Li et al., Person Search with Natural Language Description, CVPR 2017, arXiv:1702.05729, section 2.1",
+   "url": "https://arxiv.org/abs/1702.05729",
+   "captions_per_image": 2,
+   "min_words_instruction": 15,
+   "mean_words": 23.5,
+   "max_words": 96,
+   "typical_words": [
+    20,
+    40
+   ],
+   "content": [
+    "appearance",
+    "actions",
+    "poses",
+    "interactions with objects"
+   ]
+  },
+  "icfg_pedes": {
+   "source": "Ding et al., Semantically Self-Aligned Network for Text-to-Image Part-aware Person Re-identification, arXiv:2107.12666",
+   "url": "https://arxiv.org/abs/2107.12666",
+   "captions_per_image": 1,
+   "mean_words": 37.2,
+   "role": "report only; the bank targets CUHK-PEDES"
+  },
+  "rstpreid": {
+   "source": "Zhu et al., DSSL: Deep Surroundings-person Separation Learning for Text-based Person Retrieval, ACM MM 2021, arXiv:2109.05534",
+   "url": "https://arxiv.org/abs/2109.05534",
+   "captions_per_image": 2,
+   "min_words": 23,
+   "role": "report only; the bank targets CUHK-PEDES"
+  }
+ },
+ "length": {
+  "bands": [
+   [
+    15,
+    19,
+    0.35
+   ],
+   [
+    20,
+    29,
+    0.5
+   ],
+   [
+    30,
+    40,
+    0.15
+   ]
+  ],
+  "min_words": 15,
+  "max_words": 96,
+  "target_mean": 23.5,
+  "mean_tolerance": 2.0,
+  "min_share_typical": 0.5
+ },
+ "patterns": [
+  {
+   "id": "c01",
+   "sentences": [
+    "{S} is wearing {upper} and {lower}.",
+    "{P} has {hair}.",
+    "{P} is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c02",
+   "sentences": [
+    "{S} wearing {upper} with {lower}.",
+    "{P} has {hair} and is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c03",
+   "sentences": [
+    "{S} with {hair} is wearing {upper}.",
+    "{P} also wears {lower} and {shoes}."
+   ]
+  },
+  {
+   "id": "c04",
+   "sentences": [
+    "{S} is walking {pose}.",
+    "{P} is wearing {upper} and {lower}.",
+    "{P} has {hair}."
+   ]
+  },
+  {
+   "id": "c05",
+   "sentences": [
+    "{S} has on {upper} and {lower}.",
+    "{P} is carrying {carried}.",
+    "{P} has {hair}."
+   ]
+  },
+  {
+   "id": "c06",
+   "sentences": [
+    "{S} with {hair} wearing {upper_long}.",
+    "{P} is wearing {shoes} and {lower_long}."
+   ]
+  },
+  {
+   "id": "c07",
+   "sentences": [
+    "{S} is wearing {upper_long}.",
+    "{P} also has on {lower_long}.",
+    "{P} has {hair} and is wearing {shoes}.",
+    "{P} is carrying {carried}."
+   ]
+  },
+  {
+   "id": "c08",
+   "sentences": [
+    "{S} is wearing {upper} and {lower}.",
+    "{P} has {acc}.",
+    "{P} is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c09",
+   "sentences": [
+    "{S} is seen {view}.",
+    "{P} has {hair}.",
+    "{P} is wearing {lower} and {upper_long}.",
+    "{P} is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c10",
+   "sentences": [
+    "{S} wears {upper}, {lower} and {shoes}.",
+    "{P} has {hair}."
+   ]
+  },
+  {
+   "id": "c11",
+   "sentences": [
+    "{S} is wearing {upper} over {lower}.",
+    "{P} is carrying {carried}.",
+    "{P} has {acc}.",
+    "{P} has {hair}."
+   ]
+  },
+  {
+   "id": "c12",
+   "sentences": [
+    "{S} has {hair}.",
+    "{P} is wearing {upper_long}.",
+    "{P} is wearing {lower_long}.",
+    "{P} is wearing {shoes}.",
+    "{P} has {acc}."
+   ]
+  },
+  {
+   "id": "c13",
+   "sentences": [
+    "{S} is walking {pose} while carrying {carried}.",
+    "{P} is wearing {upper} and {lower}."
+   ]
+  },
+  {
+   "id": "c14",
+   "sentences": [
+    "{S} in {upper} and {lower}.",
+    "{P} is wearing {shoes} and has {hair}."
+   ]
+  },
+  {
+   "id": "c15",
+   "sentences": [
+    "{S} is dressed in {upper_long}.",
+    "{P} has on {lower}.",
+    "{P} has {hair}.",
+    "{P} is carrying {carried}.",
+    "{P} is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c16",
+   "sentences": [
+    "{S} has {hair} and is wearing {upper}.",
+    "{P} is wearing {lower} and {shoes}.",
+    "{P} has {acc}."
+   ]
+  },
+  {
+   "id": "c17",
+   "sentences": [
+    "{S} is wearing {shoes} and {upper_long}.",
+    "{P} has on {lower_long}.",
+    "{P} has {hair}.",
+    "{P} is carrying {carried}.",
+    "{P} has {acc}."
+   ]
+  },
+  {
+   "id": "c18",
+   "sentences": [
+    "{S} is walking {pose}.",
+    "{P} has {hair}.",
+    "{P} is wearing {upper_long}.",
+    "{P} also has on {lower_long}.",
+    "{P} is wearing {shoes}.",
+    "{P} is carrying {carried}."
+   ]
+  },
+  {
+   "id": "c19",
+   "sentences": [
+    "{S} wearing {upper} and {lower}.",
+    "{P} is wearing {shoes}."
+   ]
+  },
+  {
+   "id": "c20",
+   "sentences": [
+    "{S} with {hair} is wearing {upper} and {lower}.",
+    "{P} is carrying {carried}."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "benchmarks": ["cuhk-pedes", "icfg-pedes", "rstpreid"],
+  "table2": {
+    "randperson-only": {"data": "randperson", "seeds": [0, 1, 2]},
+    "generated-only": {"data": "generated", "seeds": [0, 1, 2]},
+    "mixed-natural": {"data": "mixed", "seeds": [0, 1, 2]},
+    "mixed-sampled": {"data": "mixed", "seeds": [0, 1, 2], "source_ratio": "synth=1,gen=2"},
+    "mixed-diverse": {"data": "diverse", "seeds": [0, 1, 2], "source_ratio": "synth=1,gen=2", "draws": 54600}
+  },
+  "table3": {
+    "randperson-contrastive": {"data": "randperson", "seeds": [0, 1, 2]},
+    "randperson-irra": {"data": "randperson", "seeds": [0, 1, 2], "method": "irra"},
+    "randperson-rde": {"data": "randperson", "seeds": [0, 1, 2], "method": "rde"},
+    "randperson-cmadapter": {"data": "randperson", "seeds": [0, 1, 2], "method": "cmadapter"},
+    "generated-contrastive": {"reuse": "table2/generated-only"},
+    "renderpedes-contrastive": {"data": "diverse", "seeds": [0], "source_ratio": "synth=1,gen=2", "draws": 54600},
+    "renderpedes-irra": {"data": "diverse", "seeds": [0], "method": "irra", "source_ratio": "synth=1,gen=2", "draws": 54600},
+    "renderpedes-rde": {"data": "diverse", "seeds": [0], "method": "rde", "source_ratio": "synth=1,gen=2", "draws": 54600},
+    "renderpedes-cmadapter": {"data": "diverse", "seeds": [0], "method": "cmadapter", "source_ratio": "synth=1,gen=2", "draws": 54600}
+  }
+}

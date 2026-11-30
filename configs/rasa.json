@@ -1,0 +1,41 @@
+{
+  "rasa_commit": "32f740d23a1e9ef22354458b5bce8117ba0f0e5f",
+  "bert_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "pins": {
+    "albef": "41c106161c9eb1a950260a2773995af67917ee8887bfb2a46a2e2aeed92fb2c7",
+    "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+  },
+  "image_res": 224,
+  "epochs": 30,
+  "microbatch": 16,
+  "accumulate": 4,
+  "eval_batch": 32,
+  "fusion_batch": 32,
+  "workers": 4,
+  "recipe": {
+    "seed": 0,
+    "source_ratio": "synth=1,gen=2",
+    "draws": 54600,
+    "patience": 5
+  },
+  "test_counts": {
+    "cuhk-pedes": [
+      3074,
+      6156
+    ],
+    "icfg-pedes": [
+      19848,
+      19848
+    ],
+    "rstpreid": [
+      1000,
+      2000
+    ],
+    "synthetic": [
+      9608,
+      18209
+    ]
+  }
+}
